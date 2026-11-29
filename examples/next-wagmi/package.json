@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "@rabby-wallet/rabbykit": "workspace:*",
-    "next": "15.5.27",
+    "next": "15.5.29",
     "@tanstack/react-query": "5.56.2",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
