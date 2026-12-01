@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "@rabby-wallet/rabbykit": "workspace:*",
-    "next": "15.5.27",
+    "next": "15.5.29",
     "@tanstack/react-query": "5.56.2",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
@@ -25,7 +25,7 @@
     "@types/react": "^18.0.9",
     "@types/react-dom": "^18.0.3",
     "eslint": "^8.15.0",
-    "eslint-config-next": "15.5.27",
+    "eslint-config-next": "15.5.29",
     "typescript": "^5.0.4"
   },
   "packageManager": "pnpm@9.10.0"
